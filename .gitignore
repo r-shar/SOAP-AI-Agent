@@ -1,0 +1,25 @@
+# Environment
+venv/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# IDE
+.idea/
+*.swp
+*.swo
+.vscode/
+
+# Data (contains sensitive session info)
+data/sessions/*
+data/completed_notes/*
+!data/sessions/.gitkeep
+!data/completed_notes/.gitkeep
+
+# Testing
+.pytest_cache/
